@@ -1,0 +1,189 @@
+<!-- # HTML Basics -->
+
+<!--
+/*
+! Document Declaration
+# Every HTML document begins with a DOCTYPE to tell the browser which HTML version to use
+*/
+-->
+<!DOCTYPE html>
+
+<!--
+/*
+! Root Element
+# The <html> tag wraps all content; lang attribute sets the document language
+*/
+-->
+<html lang="en">
+  
+  <!--
+  *-----------------------------------------------------------------------------------------*
+  */
+
+  <!--
+  ! Head Section
+  # Contains metadata, links to stylesheets/scripts, title, character encoding, viewport settings
+  -->
+  <head>
+    <!--
+    * -> <meta charset="UTF-8">: defines character encoding
+    * -> <meta name="viewport" content="width=device-width, initial-scale=1.0">: mobile responsiveness
+    * -> <title>: shown in browser tab
+    -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My HTML Document</title>
+    <!--
+    ? You can link external CSS or JS here:
+      <link rel="stylesheet" href="styles.css">
+      <script src="script.js" defer></script>
+    -->
+  </head>
+
+  <!--
+  *-----------------------------------------------------------------------------------------*
+  -->
+
+  <!--
+  ! Body Section
+  # Contains all the visible content of the page
+  -->
+  <body>
+    
+    <!--
+    ! Text Content
+    * -> Headings: <h1> to <h6>, h1 is largest, h6 is smallest
+    -->
+    <h1>Welcome to HTML Basics</h1>
+    <h2>Subheading Example</h2>
+
+    <!--
+    * -> Paragraphs: <p>
+    -->
+    <p>This is a paragraph of text. Use paragraphs to break your content into readable blocks.</p>
+
+    <!--
+    *-----------------------------------------------------------------------------------------*
+    -->
+
+    <!--
+    ! Links and Images
+    * -> Links: <a href="URL" target="_blank" rel="noopener">Link text</a>
+    * -> Images: <img src="path.jpg" alt="Description" width="300" />
+    -->
+    <p>Visit <a href="https://www.example.com" target="_blank" rel="noopener">Example.com</a>.</p>
+    <img src="placeholder.jpg" alt="Placeholder image" />
+
+    <!--
+    *-----------------------------------------------------------------------------------------*
+    -->
+
+    <!--
+    ! Lists
+    * -> Unordered lists: <ul> with <li> items
+    * -> Ordered lists: <ol> with <li> items
+    -->
+    <ul>
+      <li>First item</li>
+      <li>Second item</li>
+      <li>Third item</li>
+    </ul>
+
+    <ol>
+      <li>Step one</li>
+      <li>Step two</li>
+      <li>Step three</li>
+    </ol>
+
+    <!--
+    *-----------------------------------------------------------------------------------------*
+    -->
+
+    <!--
+    ! Tables
+    * -> <table> with <tr> (rows), <th> (headers), <td> (cells)
+    -->
+    <table>
+      <tr>
+        <th>Name</th>
+        <th>Age</th>
+      </tr>
+      <tr>
+        <td>Ali</td>
+        <td>30</td>
+      </tr>
+      <tr>
+        <td>Sarah</td>
+        <td>27</td>
+      </tr>
+    </table>
+
+    <!--
+    *-----------------------------------------------------------------------------------------*
+    -->
+
+    <!--
+    ! Forms
+    * -> <form> collects user input; common controls: <input>, <textarea>, <select>, <button>
+    -->
+    <form action="/submit" method="post">
+      <!-- Text input -->
+      <label for="name">Name:</label>
+      <input type="text" id="name" name="name" placeholder="Your name" />
+
+      <!-- Email input -->
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" placeholder="you@example.com" />
+
+      <!-- Dropdown -->
+      <label for="country">Country:</label>
+      <select id="country" name="country">
+        <option value="">Select</option>
+        <option value="eg">Egypt</option>
+        <option value="us">USA</option>
+      </select>
+
+      <!-- Submit button -->
+      <button type="submit">Submit</button>
+    </form>
+
+    <!--
+    *-----------------------------------------------------------------------------------------*
+    -->
+
+    <!--
+    ! Semantic Elements
+    * -> <header>, <nav>, <main>, <section>, <article>, <aside>, <footer>
+    -->
+    <header>
+      <h2>Site Header</h2>
+    </header>
+
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+      </ul>
+    </nav>
+
+    <main>
+      <section id="home">
+        <h3>Home Section</h3>
+        <p>Content goes here.</p>
+      </section>
+      <section id="about">
+        <h3>About Section</h3>
+        <p>More content here.</p>
+      </section>
+    </main>
+
+    <aside>
+      <p>Sidebar content</p>
+    </aside>
+
+    <footer>
+      <p>&copy; 2025 My Website</p>
+    </footer>
+
+  </body>
+</html>
